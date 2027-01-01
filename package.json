@@ -43,8 +43,8 @@
         "url": "https://github.com/shebang-labs/hcloud-operator/issues"
     },
     "dependencies": {
-        "@kubernetes/client-node": "^2.0.1",
-        "axios": "^1.22.0"
+        "@kubernetes/client-node": "^2.0.3",
+        "axios": "^1.23.0"
     },
     "devDependencies": {
         "@biomejs/biome": "^2.6.12",
